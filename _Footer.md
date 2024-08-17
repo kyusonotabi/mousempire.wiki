@@ -1,1 +1,1 @@
-やってみるか
+[https://seesaawiki.jp/great-indochina-0220/d/#](mouse20090128@gmail.com)
