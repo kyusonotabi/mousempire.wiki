@@ -1,1 +1,1 @@
-[https://seesaawiki.jp/great-indochina-0220/d/#](mouse20090128@gmail.com)
+[https://seesaawiki.jp/great-indochina-0220/d/#](大インドシナ帝国)
